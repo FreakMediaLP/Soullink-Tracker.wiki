@@ -1,5 +1,3 @@
-# Rules and Rulesets
-
 Every tracker has a list of **rules** that everyone with access can see. That way all players (and your stream
 viewers) know which rules apply to the run.
 

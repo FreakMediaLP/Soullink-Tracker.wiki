@@ -1,5 +1,3 @@
-# Tips and FAQ
-
 ## Search the tracker
 
 Press **Ctrl + F** (or click the magnifying glass in the header) to search the tracker.

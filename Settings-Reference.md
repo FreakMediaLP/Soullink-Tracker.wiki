@@ -1,5 +1,3 @@
-# Settings Reference
-
 There are two kinds of settings:
 
 - **Tracker settings** belong to one tracker and apply to **everyone** in it. Open a tracker and click **Settings**.

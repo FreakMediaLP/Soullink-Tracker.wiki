@@ -1,5 +1,3 @@
-# Tracker Overview
-
 Everything about a run happens on the tracker page. This page gives you a quick tour, and each section links to the
 page that explains it in detail.
 

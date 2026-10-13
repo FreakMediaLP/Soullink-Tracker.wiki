@@ -1,5 +1,3 @@
-# Counters
-
 The tracker has three counters: deaths, Elite Four items and (optionally) legendary encounters.
 
 ## Deaths

@@ -1,5 +1,3 @@
-# Team Building
-
 Later in a run your box can get big. The box filters help you find the links that fit your team, and hiding lets you
 put away links you are unlikely to ever use.
 

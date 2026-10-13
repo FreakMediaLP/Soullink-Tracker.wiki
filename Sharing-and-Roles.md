@@ -1,5 +1,3 @@
-# Sharing and Roles
-
 A tracker can be used by several people at once. Who may do what depends on their role.
 
 ## Roles

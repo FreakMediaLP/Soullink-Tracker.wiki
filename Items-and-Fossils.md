@@ -1,5 +1,3 @@
-# Items and Fossils
-
 The **Item Tracker** keeps track of the important items each player owns. It has a second side, the **Fossil
 Tracker**. Switch between them with the button in the header of the box.
 

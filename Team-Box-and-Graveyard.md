@@ -1,5 +1,3 @@
-# Team, Box and Graveyard
-
 A **link** is one row in the tracker: the Pokémon each player caught in the same area. In a solo run, a link is
 simply one Pokémon. Every link is always in exactly one place:
 

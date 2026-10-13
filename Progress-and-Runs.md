@@ -1,5 +1,3 @@
-# Progress and Runs
-
 The tracker knows the gyms, the Elite Four, the champion and the rival battles of your game, including their
 **level caps**. You tick them off as you go, and the tracker tells you your current level cap and how far you got.
 

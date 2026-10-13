@@ -1,5 +1,3 @@
-# Getting Started
-
 This page walks you through everything you need for your first run: an account, a tracker and your fellow players.
 
 ## 1. Create an account

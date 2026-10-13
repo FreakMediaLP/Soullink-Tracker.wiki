@@ -1,5 +1,3 @@
-# Supported Games
-
 The tracker includes the gyms, Elite Four, champion, rival battles and level caps for every main series game up to
 Generation 6:
 
