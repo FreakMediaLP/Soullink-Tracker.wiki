@@ -63,7 +63,7 @@ These are saved with your account, so they follow you to every device.
 ### Pokémon image styles
 
 The **Pokémon images** setting controls how Pokémon are shown throughout the app. **Mixed** is the default. It is
-not a third kind of image: it combines official artwork in the larger collection views with classic sprites in
+not a third kind of image: it combines official artwork in the larger collection views with default sprites in
 the rest of the tracker.
 
 | Style                 | Team and Box | Other Pokémon views | Generation-specific sprites                 |
@@ -74,15 +74,39 @@ the rest of the tracker.
 
 #### Visual comparison
 
-The tracker uses the same two image types shown here. Mixed mode chooses between them depending on the view.
+These screenshots show the same Mudkip card in all three image variants. Open a heading to switch the displayed
+example; only one stays open at a time.
 
-|                                                                         Official artwork                                                                         |                                                             Classic sprite                                                              |
-| :--------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------: |
-| <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png" alt="Official artwork of Mudkip" width="160"> | <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/258.png" alt="Classic sprite of Mudkip" width="160"> |
+<details name="pokemon-image-comparison" open>
+<summary><strong>Official artwork</strong></summary>
 
-When **Generation-specific sprites** is enabled, the tracker uses a sprite matching the selected game whenever
-one is available. If that exact sprite does not exist, it automatically uses a suitable fallback. This setting
-does not change official artwork.
+[[/images/pokemon-image-styles/pokemon-artwork.png|Mudkip displayed with official artwork in the graveyard]]
+
+Shown when **Pokémon images** is set to **Artworks**.
+
+</details>
+
+<details name="pokemon-image-comparison">
+<summary><strong>Default sprite (Gen 5 style)</strong></summary>
+
+[[/images/pokemon-image-styles/pokemon-default-sprite.png|Mudkip displayed with the default Gen 5 style sprite in the graveyard]]
+
+Shown in a sprite view when **Generation-specific sprites** is off.
+
+</details>
+
+<details name="pokemon-image-comparison">
+<summary><strong>Generation-specific sprite (Emerald)</strong></summary>
+
+[[/images/pokemon-image-styles/pokemon-emerald-sprite.png|Mudkip displayed with its Pokémon Emerald sprite in the graveyard]]
+
+Shown for Pokémon Emerald when **Generation-specific sprites** is on.
+
+</details>
+
+The default sprite uses the Gen 5 style. When **Generation-specific sprites** is enabled, the tracker replaces it
+with a sprite matching the selected game whenever one is available. If that exact sprite does not exist, it
+automatically uses a suitable fallback. This setting does not change official artwork.
 
 Pokémon and item images are loaded from GitHub. You can decline external images and continue using the tracker;
 the choice can be changed later in account settings.
