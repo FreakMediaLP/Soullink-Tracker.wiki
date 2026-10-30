@@ -74,13 +74,13 @@ the rest of the tracker.
 
 #### Visual comparison
 
-These screenshots show the same Mudkip card in all three image variants. Open a heading to switch the displayed
+These screenshots show the same team table in all three image variants. Open a heading to switch the displayed
 example; only one stays open at a time.
 
 <details name="pokemon-image-comparison" open>
 <summary><strong>Official artwork</strong></summary>
 
-[[/images/pokemon-image-styles/pokemon-artwork.png|Mudkip displayed with official artwork in the graveyard]]
+[[/images/pokemon-image-styles/pokemon-artwork.png|A Pokémon team displayed with official artwork]]
 
 Shown when **Pokémon images** is set to **Artworks**.
 
@@ -89,18 +89,18 @@ Shown when **Pokémon images** is set to **Artworks**.
 <details name="pokemon-image-comparison">
 <summary><strong>Default sprite (Gen 5 style)</strong></summary>
 
-[[/images/pokemon-image-styles/pokemon-default-sprite.png|Mudkip displayed with the default Gen 5 style sprite in the graveyard]]
+[[/images/pokemon-image-styles/pokemon-default-sprite.png|A Pokémon team displayed with default Gen 5 style sprites]]
 
 Shown in a sprite view when **Generation-specific sprites** is off.
 
 </details>
 
 <details name="pokemon-image-comparison">
-<summary><strong>Generation-specific sprite (Emerald)</strong></summary>
+<summary><strong>Generation-specific sprites (Red/Blue)</strong></summary>
 
-[[/images/pokemon-image-styles/pokemon-emerald-sprite.png|Mudkip displayed with its Pokémon Emerald sprite in the graveyard]]
+[[/images/pokemon-image-styles/pokemon-rby-sprite.png|A Pokémon team displayed with generation-specific Pokémon Red and Blue sprites]]
 
-Shown for Pokémon Emerald when **Generation-specific sprites** is on.
+Shown for Pokémon Red/Blue when **Generation-specific sprites** is on.
 
 </details>
 
