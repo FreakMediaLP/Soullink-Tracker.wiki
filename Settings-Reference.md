@@ -55,9 +55,37 @@ These are saved with your account, so they follow you to every device.
 | **Display name**                | The name other members see. Doesn't have to be unique.                                                                         |
 | **Reset password**              | Sends you an email with a link to set a new password. Your email address itself can't be changed.                              |
 | **Multi-language search**       | Find Pokémon and items by their English _and_ German name, no matter which language you use                                    |
-| **Generation-specific sprites** | Shows Pokémon in the sprite style of your game's generation, e.g. Gen 1 sprites for Red/Blue                                   |
-| **Use sprites everywhere**      | Shows sprites instead of the official artwork in all views                                                                     |
+| **External images from GitHub** | Allow Pokémon and item images to load. Turning this off also removes the app's image cache from the current browser            |
+| **Pokémon images**              | Choose Artworks, Mixed or Sprites. See [Pokémon image styles](#pokémon-image-styles) below                                     |
+| **Generation-specific sprites** | Match sprites to the selected game where available. This is disabled when Pokémon images is set to Artworks                    |
 | **Wiki provider**               | Which wiki opens when you click a Pokémon name. Can be set separately for German and English (PokéWiki, Bulbapedia, PokémonDB) |
+
+### Pokémon image styles
+
+The **Pokémon images** setting controls how Pokémon are shown throughout the app. **Mixed** is the default. It is
+not a third kind of image: it combines official artwork in the larger collection views with classic sprites in
+the rest of the tracker.
+
+| Style                 | Team and Box | Other Pokémon views | Generation-specific sprites                 |
+| --------------------- | ------------ | ------------------- | ------------------------------------------- |
+| **Artworks**          | Artwork      | Artwork             | Unavailable                                 |
+| **Mixed** _(default)_ | Artwork      | Sprite              | Used in the views that display sprites      |
+| **Sprites**           | Sprite       | Sprite              | Used throughout the tracker where available |
+
+#### Visual comparison
+
+The tracker uses the same two image types shown here. Mixed mode chooses between them depending on the view.
+
+|                                                                         Official artwork                                                                         |                                                             Classic sprite                                                              |
+| :--------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------: |
+| <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png" alt="Official artwork of Mudkip" width="160"> | <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/258.png" alt="Classic sprite of Mudkip" width="160"> |
+
+When **Generation-specific sprites** is enabled, the tracker uses a sprite matching the selected game whenever
+one is available. If that exact sprite does not exist, it automatically uses a suitable fallback. This setting
+does not change official artwork.
+
+Pokémon and item images are loaded from GitHub. You can decline external images and continue using the tracker;
+the choice can be changed later in account settings.
 
 ## Saved in your browser only
 
