@@ -74,33 +74,52 @@ the rest of the tracker.
 
 #### Visual comparison
 
-These screenshots show the same team table in all three image variants. Open a heading to switch the displayed
-example; only one stays open at a time.
+These examples compare the same Box and Graveyard entries. They make the important difference in **Mixed**
+visible: collection views such as the Box use artwork, while the Graveyard uses sprites. Open a heading to switch
+the displayed example; only one stays open at a time.
 
 <details name="pokemon-image-comparison" open>
-<summary><strong>Official artwork</strong></summary>
+<summary><strong>Artworks</strong></summary>
 
-[[/images/pokemon-image-styles/pokemon-artwork.png|A Pokémon team displayed with official artwork]]
+**Box**
 
-Shown when **Pokémon images** is set to **Artworks**.
+[[/images/pokemon-image-styles/box-artwork.png|A Pokémon box displayed with official artwork]]
 
-</details>
+**Graveyard**
 
-<details name="pokemon-image-comparison">
-<summary><strong>Default sprite (Gen 5 style)</strong></summary>
+[[/images/pokemon-image-styles/graveyard-artwork.png|A Pokémon graveyard displayed with official artwork]]
 
-[[/images/pokemon-image-styles/pokemon-default-sprite.png|A Pokémon team displayed with default Gen 5 style sprites]]
-
-Shown in a sprite view when **Generation-specific sprites** is off.
+Both views use official artwork.
 
 </details>
 
 <details name="pokemon-image-comparison">
-<summary><strong>Generation-specific sprites (Red/Blue)</strong></summary>
+<summary><strong>Mixed (default)</strong></summary>
 
-[[/images/pokemon-image-styles/pokemon-rby-sprite.png|A Pokémon team displayed with generation-specific Pokémon Red and Blue sprites]]
+**Box — artwork**
 
-Shown for Pokémon Red/Blue when **Generation-specific sprites** is on.
+[[/images/pokemon-image-styles/box-artwork.png|A Pokémon box displayed with official artwork]]
+
+**Graveyard — sprites**
+
+[[/images/pokemon-image-styles/graveyard-sprites.png|A Pokémon graveyard displayed with sprites]]
+
+The Box uses artwork, while the Graveyard uses sprites.
+
+</details>
+
+<details name="pokemon-image-comparison">
+<summary><strong>Sprites</strong></summary>
+
+**Box**
+
+[[/images/pokemon-image-styles/box-sprites.png|A Pokémon box displayed with sprites]]
+
+**Graveyard**
+
+[[/images/pokemon-image-styles/graveyard-sprites.png|A Pokémon graveyard displayed with sprites]]
+
+Both views use sprites.
 
 </details>
 
